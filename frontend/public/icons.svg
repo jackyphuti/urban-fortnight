@@ -1,0 +1,62 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>Nexus App Icon</title>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a0035"/>
+      <stop offset="100%" stop-color="#0d0028"/>
+    </linearGradient>
+    <radialGradient id="coreg" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#c4b5fd"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </radialGradient>
+    <linearGradient id="nodeg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c4b5fd"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="lineg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.55"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="120" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="120" fill="none" stroke="rgba(167,139,250,0.25)" stroke-width="2"/>
+
+  <ellipse cx="256" cy="256" rx="160" ry="160" fill="url(#glow)"/>
+
+  <g transform="translate(256,256)">
+    <polygon points="0,-110 95.3,-55 95.3,55 0,110 -95.3,55 -95.3,-55"
+      fill="none" stroke="url(#lineg)" stroke-width="2" opacity="0.65"/>
+
+    <line x1="0" y1="-110" x2="95.3" y2="55" stroke="url(#lineg)" stroke-width="1.2" opacity="0.3"/>
+    <line x1="0" y1="-110" x2="-95.3" y2="55" stroke="url(#lineg)" stroke-width="1.2" opacity="0.3"/>
+    <line x1="95.3" y1="-55" x2="-95.3" y2="-55" stroke="url(#lineg)" stroke-width="1.2" opacity="0.3"/>
+    <line x1="95.3" y1="-55" x2="-95.3" y2="55" stroke="url(#lineg)" stroke-width="1.2" opacity="0.3"/>
+    <line x1="95.3" y1="55" x2="-95.3" y2="-55" stroke="url(#lineg)" stroke-width="1.2" opacity="0.3"/>
+    <line x1="0" y1="110" x2="95.3" y2="-55" stroke="url(#lineg)" stroke-width="1.2" opacity="0.3"/>
+    <line x1="0" y1="110" x2="-95.3" y2="-55" stroke="url(#lineg)" stroke-width="1.2" opacity="0.3"/>
+
+    <circle cx="0" cy="-110" r="10" fill="url(#nodeg)"/>
+    <circle cx="95.3" cy="-55" r="10" fill="url(#nodeg)"/>
+    <circle cx="95.3" cy="55" r="10" fill="url(#nodeg)"/>
+    <circle cx="0" cy="110" r="10" fill="url(#nodeg)"/>
+    <circle cx="-95.3" cy="55" r="10" fill="url(#nodeg)"/>
+    <circle cx="-95.3" cy="-55" r="10" fill="url(#nodeg)"/>
+
+    <circle cx="0" cy="-110" r="5" fill="white" opacity="0.92"/>
+    <circle cx="95.3" cy="-55" r="5" fill="white" opacity="0.92"/>
+    <circle cx="95.3" cy="55" r="5" fill="white" opacity="0.92"/>
+    <circle cx="0" cy="110" r="5" fill="white" opacity="0.92"/>
+    <circle cx="-95.3" cy="55" r="5" fill="white" opacity="0.92"/>
+    <circle cx="-95.3" cy="-55" r="5" fill="white" opacity="0.92"/>
+
+    <circle cx="0" cy="0" r="30" fill="url(#coreg)"/>
+    <circle cx="0" cy="0" r="30" fill="none" stroke="rgba(196,181,253,0.5)" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="14" fill="white" opacity="0.95"/>
+  </g>
+</svg>
